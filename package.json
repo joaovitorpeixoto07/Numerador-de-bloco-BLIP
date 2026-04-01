@@ -1,0 +1,19 @@
+{
+  "name": "numerar-blocos",
+  "version": "1.0.0",
+  "description": "Script para numerar blocos de fluxo JSON exportados do BLiP.",
+  "main": "numerarBlocos.js",
+  "scripts": {
+    "start": "node numerarBlocos.js",
+    "number": "node numerarBlocos.js",
+    "dry-run": "node numerarBlocos.js --dry-run"
+  },
+  "keywords": [
+    "blip",
+    "fluxo",
+    "numerar",
+    "json"
+  ],
+  "author": "",
+  "license": "MIT"
+}
